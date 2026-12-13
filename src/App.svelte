@@ -13,12 +13,14 @@
   import InstagramIcon from '~icons/fa-brands/instagram'
   import ArrowIcon from '~icons/mdi/arrow-top-right'
   import ResumeIcon from '~icons/mdi/file-document-outline'
+  import TalksIcon from '~icons/mdi/presentation'
   import Field from './Field.svelte'
   import { kinetic, splitWords } from './kinetic'
 
   const links = [
     { name: 'Portfolio', note: 'Projects and experience', url: 'https://asternberg.xyz', logo: portfolioLogo, invert: true },
     { name: 'Resume', note: 'Education, experience, and skills', url: 'https://resume.yoyojesus.xyz', icon: ResumeIcon },
+    { name: 'Talks', note: 'Talks, workshops, and presentations', url: 'https://speach.asternberg.xyz', icon: TalksIcon },
     { name: 'HacKSU', note: 'The largest CS club at Kent State', url: 'https://hacksu.com', logo: hacksuLogo },
     { name: 'Kent Hack It', note: 'HacKSU capture the flag competition', url: 'https://ctf.hacksu.com', logo: khiLogo },
     { name: 'Kent Hack Enough', note: 'Kent State hackathon', url: 'https://khe.io', logo: kheLogo },
